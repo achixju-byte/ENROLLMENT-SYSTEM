@@ -23,6 +23,7 @@ Group members: Joef Deiniel B. Banaag, Althea Jhade R. Fajarito, Julia Rexanne C
 
 
 ## Project Structure
+```text
 src/
 ├── UniversityLegacySystem.java
 ├── contract/
@@ -36,7 +37,8 @@ src/
 │   ├── ExternalAuditor.java
 │   └── Course.java
 └── admin/
-    └── Records.java          
+    └── Records.java
+```
 
 ## Project Development
 
