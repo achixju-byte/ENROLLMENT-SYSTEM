@@ -23,22 +23,20 @@ Group members: Joef Deiniel B. Banaag, Althea Jhade R. Fajarito, Julia Rexanne C
 
 
 ## Project Structure
-
 src/
-
-├── UniversityLegacySystem.java      
+├── UniversityLegacySystem.java
 ├── contract/
-│   └── UniversityEntityOperations.java 
+│   └── UniversityEntityOperations.java
 ├── model/
-│   ├── UniversityRoles.java            
-│   ├── RegularUndergrad.java           
-│   ├── GraduateStudent.java            
-│   ├── InternationalExchangeStudent.java 
-│   ├── TeachingAssistant.java          
-│   ├── ExternalAuditor.java            
-│   └── Course.java                     
+│   ├── UniversityRoles.java
+│   ├── RegularUndergrad.java
+│   ├── GraduateStudent.java
+│   ├── InternationalExchangeStudent.java
+│   ├── TeachingAssistant.java
+│   ├── ExternalAuditor.java
+│   └── Course.java
 └── admin/
-    └── Records.java                   
+    └── Records.java          
 
 ## Project Development
 
